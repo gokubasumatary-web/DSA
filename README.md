@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/gokubasumatary-web/DSA/tree/master/0001-two-sum) |
 | [0018-4sum](https://github.com/gokubasumatary-web/DSA/tree/master/0018-4sum) |
 | [0053-maximum-subarray](https://github.com/gokubasumatary-web/DSA/tree/master/0053-maximum-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gokubasumatary-web/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -30,4 +31,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gokubasumatary-web/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/gokubasumatary-web/DSA/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
