@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/gokubasumatary-web/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/gokubasumatary-web/DSA/tree/master/0018-4sum) |
 | [0053-maximum-subarray](https://github.com/gokubasumatary-web/DSA/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/gokubasumatary-web/DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gokubasumatary-web/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Two Pointers
 |  |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/gokubasumatary-web/DSA/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/gokubasumatary-web/DSA/tree/master/0152-maximum-product-subarray) |
 ## Binary Search
 |  |
 | ------- |
